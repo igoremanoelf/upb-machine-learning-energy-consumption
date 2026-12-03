@@ -1,0 +1,6 @@
+dataset.csv
+just_features.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
